@@ -1,12 +1,18 @@
-{ pkgs, ... }: 
+{ lib, ... }:
 
 {
   virtualisation = {
     waydroid.enable = true;
-    waydroid.package = pkgs.waydroid-nftables;
-
-    docker.enable = true;
+    docker = {
+      enable = true;
+      enableOnBoot = false;
+    };
 
     libvirtd.enable = true;
   };
+
+  systemd.services = {
+    waydroid-container.wantedBy = lib.mkForce [ ];
+  };
+  systemd.sockets.docker.wantedBy = lib.mkForce [ ];
 }

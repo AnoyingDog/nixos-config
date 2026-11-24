@@ -30,10 +30,10 @@
         default = {
           auto_hide = false;
           background_opacity = 0.75;
-          border = "outline";
+          border = "outline_variant";
           border_width = 0.0;
           capsule = false;
-          capsule_fill = "surface_variant";
+          capsule_fill = "surface_container";
           capsule_group = [ ];
           capsule_opacity = 1.0;
           capsule_padding = 6.0;
@@ -128,7 +128,7 @@
         active_scale = 1.0;
         auto_hide = true;
         background_opacity = 0.88;
-        border = "outline";
+        border = "outline_variant";
         border_width = 0.0;
         concave_edge_corners = true;
         cross_axis_padding = 8;
@@ -300,7 +300,7 @@
             type = "login_box";
 
             settings = {
-              background_color = "surface_variant";
+              background_color = "surface_container";
               background_opacity = 0.88;
               background_radius = 12.0;
               center_password_text = false;
@@ -323,7 +323,7 @@
             type = "login_box";
 
             settings = {
-              background_color = "surface_variant";
+              background_color = "surface_container";
               background_opacity = 0.88;
               background_radius = 12.0;
               center_password_text = false;
@@ -415,7 +415,6 @@
       };
 
       shell = {
-        app_icon_colorize = false;
         avatar_path = toString assets.profile-picture;
         button_borders = true;
         card_borders = true;
@@ -780,7 +779,7 @@
 
         workspaces = {
           active_pill_size = 1.5;
-          occupied_color = "surface_variant";
+          occupied_color = "surface_container";
           scale = 1.25;
           type = "workspaces";
         };
