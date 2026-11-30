@@ -6,6 +6,8 @@
     opencode
     vscode-fhs
     teams-for-linux
+    qbittorrent
+
 
     #fonts
     nerd-fonts.caskaydia-cove
@@ -39,6 +41,7 @@
     gamescope
     appimage-run
     appimageupdate
+    umu-launcher
 
     hyprpicker
 

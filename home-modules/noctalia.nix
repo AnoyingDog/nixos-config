@@ -130,6 +130,7 @@
         background_opacity = 0.88;
         border = "outline_variant";
         border_width = 0.0;
+        colorize_icons = false;
         concave_edge_corners = true;
         cross_axis_padding = 8;
         enabled = false;
@@ -300,7 +301,7 @@
             type = "login_box";
 
             settings = {
-              background_color = "surface_container";
+              background_color = "surface_variant";
               background_opacity = 0.88;
               background_radius = 12.0;
               center_password_text = false;
@@ -323,7 +324,7 @@
             type = "login_box";
 
             settings = {
-              background_color = "surface_container";
+              background_color = "surface_variant";
               background_opacity = 0.88;
               background_radius = 12.0;
               center_password_text = false;
@@ -348,9 +349,10 @@
         background_opacity = 0.80;
         border = true;
         collapse_on_dismiss = true;
+        colorize_icons = false;
         enable_daemon = true;
         history_retention_hours = 0;
-        layer = "top";
+        layer = "overlay";
         max_visible = 0;
         monitors = [ "DP-2" ];
         offset_x = 100;
@@ -779,7 +781,7 @@
 
         workspaces = {
           active_pill_size = 1.5;
-          occupied_color = "surface_container";
+          occupied_color = "surface_variant";
           scale = 1.25;
           type = "workspaces";
         };
