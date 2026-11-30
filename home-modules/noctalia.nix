@@ -417,7 +417,7 @@
       };
 
       shell = {
-        avatar_path = toString assets.profile-picture;
+        avatar_path = "${assets.profile-picture}";
         button_borders = true;
         card_borders = true;
         clipboard_auto_paste = "auto";
@@ -658,7 +658,7 @@
       };
 
       wallpaper = {
-        directory = toString assets.wallpaper-dir;
+        directory = "${assets.wallpaper-dir}";
         directory_dark = "";
         directory_light = "";
         edge_smoothness = 1;

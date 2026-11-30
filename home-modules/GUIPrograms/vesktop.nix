@@ -14,6 +14,6 @@
   programs.vesktop.enable = true;
 
   programs.vesktop.vencord.themes = {
-    "theme.css" = toString (assets.configFiles + "/vesktop/theme.css");
+    "theme.css" = "${assets.configFiles}/vesktop/theme.css";
   };
 }

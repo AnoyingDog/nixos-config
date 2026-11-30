@@ -6,5 +6,5 @@
       enableFishIntegration = true;
   };
 
-  xdg.configFile."starship.toml".source = toString (assets.configFiles + "/starship.toml");
+  xdg.configFile."starship.toml".source = "${assets.configFiles}/starship.toml";
 }

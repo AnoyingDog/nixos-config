@@ -52,6 +52,23 @@
 
   let
     system = "x86_64-linux";
+    pkgs = nixpkgs.legacyPackages.${system};
+
+    # A real derivation, so assets/scripts live in a store path that can be
+    # tracked as a dependency/rooted by the Home Manager generation.
+    assetsPackage = pkgs.stdenv.mkDerivation {
+      name = "leon-assets";
+      assetsSrc = ./assets;
+      scriptsSrc = ./scripts;
+      dontUnpack = true;
+      installPhase = ''
+        mkdir -p $out
+        cp -r $assetsSrc/. $out/
+        mkdir -p $out/scripts
+        cp -r $scriptsSrc/. $out/scripts/
+      '';
+      dontFixup = true;
+    };
   in
   {
     nixosConfigurations."The-Silly-Machine" = nixpkgs.lib.nixosSystem {
@@ -76,13 +93,14 @@
               spicePkgs = inputs.spicetify-nix.legacyPackages.${system};
 
               assets = {
-                wallpaper = ./assets/wallpapers/default-wallpaper.png;
-                wallpaper-dir = ./assets/wallpapers;
-                profile-picture = ./assets/profile-picture.png;
+                package = assetsPackage;
+                wallpaper = "${assetsPackage}/wallpapers/default-wallpaper.png";
+                wallpaper-dir = "${assetsPackage}/wallpapers";
+                profile-picture = "${assetsPackage}/profile-picture.png";
                 configFiles = ./configFiles;
               };
 
-              scripts = ./scripts;
+              scripts = "${assetsPackage}/scripts";
 
             };
 

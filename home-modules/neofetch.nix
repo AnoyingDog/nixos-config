@@ -4,5 +4,5 @@
   home.packages = [
     pkgs-old.neofetch
   ];
-  xdg.configFile."neofetch".source = toString (assets.configFiles + "/neofetch");
+  xdg.configFile."neofetch".source = "${assets.configFiles}/neofetch";
 }
