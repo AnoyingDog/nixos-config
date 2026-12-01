@@ -150,7 +150,6 @@
     hl.bind(mainMod .. " + P", hl.dsp.exec_cmd("hyprpicker -a --format=hex"))
     hl.bind(mainMod .. " + G", hl.dsp.exec_cmd("${scripts}/GetActiveWindowTitle.sh"))
     hl.bind(mainMod .. " + W", hl.dsp.exec_cmd("${scripts}/ToggleMic.sh"))
-    hl.bind(mainMod .. " + O", hl.dsp.exec_cmd("${scripts}/gpu-screen-recorder.sh"))
 
     hl.bind(mainMod .. " + S", hl.dsp.exec_cmd("noctalia msg screenshot-region"))
     hl.bind(mainMod .. " + SHIFT + S", hl.dsp.exec_cmd("noctalia msg screenshot-window"))

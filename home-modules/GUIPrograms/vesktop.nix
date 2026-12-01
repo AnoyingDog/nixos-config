@@ -13,7 +13,7 @@
 
   programs.vesktop.enable = true;
 
-  programs.vesktop.vencord.themes = {
-    "theme.css" = "${assets.configFiles}/vesktop/theme.css";
-  };
+  #programs.vesktop.vencord.themes = {
+    #"theme.css" = "${assets.configFiles}/vesktop/theme.css";
+  #};
 }
