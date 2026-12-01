@@ -1,4 +1,6 @@
 #!/usr/bin/env bash
+set -eou pipefail
+
 if ! systemctl --user is-active --quiet gsr-replay; then
   notify-send "gsr-replay not running" "Starting the service..."\
   --urgency critical --app-name "gpu-screen-recorder.sh "
