@@ -30,10 +30,10 @@
         default = {
           auto_hide = false;
           background_opacity = 0.75;
-          border = "outline";
+          border = "outline_variant";
           border_width = 0.0;
           capsule = false;
-          capsule_fill = "surface_variant";
+          capsule_fill = "surface_container";
           capsule_group = [ ];
           capsule_opacity = 1.0;
           capsule_padding = 6.0;
@@ -128,8 +128,9 @@
         active_scale = 1.0;
         auto_hide = true;
         background_opacity = 0.88;
-        border = "outline";
+        border = "outline_variant";
         border_width = 0.0;
+        colorize_icons = false;
         concave_edge_corners = true;
         cross_axis_padding = 8;
         enabled = false;
@@ -348,9 +349,10 @@
         background_opacity = 0.80;
         border = true;
         collapse_on_dismiss = true;
+        colorize_icons = false;
         enable_daemon = true;
         history_retention_hours = 0;
-        layer = "top";
+        layer = "overlay";
         max_visible = 0;
         monitors = [ "DP-2" ];
         offset_x = 100;
@@ -415,8 +417,7 @@
       };
 
       shell = {
-        app_icon_colorize = false;
-        avatar_path = toString assets.profile-picture;
+        avatar_path = "${assets.profile-picture}";
         button_borders = true;
         card_borders = true;
         clipboard_auto_paste = "auto";
@@ -657,7 +658,7 @@
       };
 
       wallpaper = {
-        directory = toString assets.wallpaper-dir;
+        directory = "${assets.wallpaper-dir}";
         directory_dark = "";
         directory_light = "";
         edge_smoothness = 1;

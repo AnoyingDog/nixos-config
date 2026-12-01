@@ -1,9 +1,13 @@
 #!/usr/bin/env bash
 set -eou pipefail
 
-CACHEFILE=~/.cache/scripts/activewindow
-export CACHEFILE
+trim() {
+    local value=$1
+    value=${value#"${value%%[![:space:]]*}"}
+    value=${value%"${value##*[![:space:]]}"}
+    printf '%s' "$value"
+}
 
-touch ${CACHEFILE} && rm $CACHEFILE
-hyprctl activewindow | grep -E "initialTitle|initialClass" >> $CACHEFILE
-cat ${CACHEFILE} | while read -r OUTPUT; do notify-send "$OUTPUT"; done
+hyprctl activewindow | grep -E "initialTitle|initialClass" | while IFS=: read -r KEY VALUE; do
+    notify-send "$(trim "$KEY")" "$(trim "$VALUE")" -a "Active Window Title"
+done

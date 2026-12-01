@@ -3,9 +3,10 @@
 {
   programs = {
     fish.enable = true;
-
-    steam = { enable = true;
+    steam = {
+      enable = true;
       remotePlay.openFirewall = true;
+      localNetworkGameTransfers.openFirewall = true;
     };
     corectrl.enable = true;
     nix-ld.enable = true;

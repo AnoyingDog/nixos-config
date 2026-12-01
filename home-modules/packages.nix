@@ -8,6 +8,8 @@
     opencode
     vscode-fhs
     teams-for-linux
+    qbittorrent
+
 
     #fonts
     nerd-fonts.caskaydia-cove

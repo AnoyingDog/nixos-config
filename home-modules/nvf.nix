@@ -3,7 +3,7 @@
 {
 
   imports = [
-    inputs.nvf.homeManagerModules.default
+    inputs.nvf.homeModules.default
   ];
 
   programs.nvf = {

@@ -1,4 +1,4 @@
-{ config, pkgs, inputs, catppuccin, ... }:
+{ config, pkgs, inputs, catppuccin, assets, ... }:
 
 {
   imports = [
@@ -8,7 +8,10 @@
 
   home = {
     username = "leon";
-    stateVersion = "26.05"; 
+    stateVersion = "26.05";
+    # Root the assets derivation in the Home Manager generation so its store
+    # path can't be garbage collected while this config is active.
+    packages = [ assets.package ];
     sessionVariables = {
       EDITOR = "nvim";
       VISUAL = "nvim";

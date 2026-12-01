@@ -53,7 +53,7 @@ widget_order = [ "lockscreen-login-box@DP-3", "lockscreen-login-box@DP-2" ]
     type = "login_box"
 
         [lockscreen_widgets.widget."lockscreen-login-box@DP-2".settings]
-        background_color = "surface_variant"
+        background_color = "surface_container"
         background_opacity = 0.88
         background_radius = 12.0
         center_password_text = false
@@ -80,7 +80,7 @@ widget_order = [ "lockscreen-login-box@DP-3", "lockscreen-login-box@DP-2" ]
     type = "login_box"
 
         [lockscreen_widgets.widget."lockscreen-login-box@DP-3".settings]
-        background_color = "surface_variant"
+        background_color = "surface_container"
         background_opacity = 0.88
         background_radius = 12.0
         center_password_text = false
@@ -147,5 +147,5 @@ hide_passive = false
 
 [widget.workspaces]
 active_pill_size = 1.5
-occupied_color = "surface_variant"
+occupied_color = "surface_container"
 scale = 1.25
